@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sooby AI</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background: #081120;
+            color: white;
+        }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 70px;
+        }
+        
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+        }
+        
+        .logo span {
+            color: #8b5cf6;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            transition: .3s;
+        }
+        
+        nav a:hover {
+            color: #8b5cf6;
+        }
+        
+        button {
+            background: #8b5cf6;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px;
+        }
+        
+        .hero-text {
+            width: 50%;
+        }
+        
+        .hero h1 {
+            font-size: 60px;
+        }
+        
+        .hero h1 span {
+            color: #8b5cf6;
+        }
+        
+        .hero p {
+            margin: 20px 0;
+            color: #cfcfcf;
+            line-height: 1.7;
+        }
+        
+        .hero img {
+            width: 420px;
+            border-radius: 20px;
+        }
+        
+        .features {
+            padding: 80px;
+            text-align: center;
+        }
+        
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .card {
+            background: #111827;
+            width: 300px;
+            padding: 30px;
+            border-radius: 15px;
+            transition: .3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card h3 {
+            margin: 20px 0;
+        }
+        
+        .card p {
+            color: #cfcfcf;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            Sooby <span>AI</span>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <button onclick="welcome()">
+Try Now
+</button>
+
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>The Future of <span>AI</span></h1>
+
+            <p>
+                Sooby AI helps you create faster, learn smarter and build amazing projects with artificial intelligence.
+            </p>
+
+            <button onclick="changeText()">
+Get Started
+</button>
+
+            <h2 id="message"></h2>
+
+        </div>
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800" alt="AI">
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <h2>Powerful Features</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>AI Chat</h3>
+                <p>Ask anything and get instant answers.</p>
+            </div>
+
+            <div class="card">
+                <h3>Image Generator</h3>
+                <p>Create beautiful images in seconds.</p>
+            </div>
+
+            <div class="card">
+                <h3>Code Generator</h3>
+                <p>Generate HTML, CSS and JavaScript.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script>
+        function welcome() {
+            alert("Welcome to Sooby AI 🚀");
+        }
+
+        function changeText() {
+
+            document.getElementById("message").innerHTML = "Let's build something amazing!";
+
+        }
+    </script>
+
+</body>
+
+</html>
